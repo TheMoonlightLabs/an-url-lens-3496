@@ -1,0 +1,7 @@
+name = "an-app-url-lens-3496"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-url-lens-3496.sorcora.com"
+custom_domain = true
